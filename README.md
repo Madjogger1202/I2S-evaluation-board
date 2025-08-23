@@ -22,7 +22,7 @@
 
 ---
 
-## Digital Audio Pinout (from your schematics)
+## Digital Audio Pinout
 
 ### DA2 — CJC4344H (5‑pin)
 | Pin | Signal   |
